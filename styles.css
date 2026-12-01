@@ -435,3 +435,39 @@ h3 {
 .contact-placeholder a:hover {
   text-decoration: underline;
 }
+
+
+/* Fixed-price menu */
+.set-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+.set-menu {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--yellow);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.set-menu h4 {
+  margin: 0 0 0.75rem;
+  color: var(--red);
+  font-size: 1.1rem;
+}
+
+.set-menu p {
+  margin: 0;
+}
+
+.set-menu .price {
+  margin-top: 0.85rem;
+  font-size: 1.15rem;
+}
+
+.set-menu-note,
+.menu-note {
+  margin-top: 0.75rem;
+}
